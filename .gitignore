@@ -1,0 +1,26 @@
+# Estado local da sincronização (contém nomes de arquivo com device ID pessoal)
+tpv_sync_state.json
+
+# Tokens OAuth do Garmin Connect
+.garminconnect/
+*.garminconnect
+
+# Variáveis de ambiente locais
+.env
+.env.local
+
+# Ambiente virtual Python (gerado pelo uv)
+mcp/garmin_mcp/.venv/
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# VS Code
+.vscode/
